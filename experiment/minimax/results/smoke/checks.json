@@ -1,0 +1,15 @@
+{
+  "changed_ids": 1,
+  "repeat_disagreements": {
+    "G2": 1,
+    "G3": 0
+  },
+  "success": 25,
+  "failures": 0,
+  "expected": 25,
+  "paired": 10,
+  "trajectories": 20,
+  "truncated": 0,
+  "seconds": 149.7650993000134,
+  "tokens": 14581
+}

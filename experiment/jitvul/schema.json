@@ -1,0 +1,104 @@
+{
+  "idx": 800,
+  "project": 267,
+  "cve": 730,
+  "rows": 879,
+  "cwe": 91,
+  "targets": {
+    "1": 879
+  },
+  "same_revision": 2,
+  "identical_functions": 1,
+  "empty_functions": 0,
+  "full_hash_counts": {
+    "vulnerability_fixing_commit_id": 874,
+    "vulnerable_commit_id": 879,
+    "vulnerability_introducing_commit_id": 879
+  },
+  "schema": {
+    "idx": {
+      "int": 879
+    },
+    "project": {
+      "str": 879
+    },
+    "project_url": {
+      "str": 879
+    },
+    "target": {
+      "int": 879
+    },
+    "func_hash": {
+      "int": 879
+    },
+    "file_name": {
+      "str": 879
+    },
+    "file_hash": {
+      "int": 879
+    },
+    "cwe": {
+      "list": 879
+    },
+    "cve": {
+      "str": 879
+    },
+    "cve_desc": {
+      "str": 879
+    },
+    "nvd_url": {
+      "str": 879
+    },
+    "vulnerability_fixing_commit_id": {
+      "str": 879
+    },
+    "vulnerability_fixing_commit_url": {
+      "str": 879
+    },
+    "vulnerability_fixing_commit_message": {
+      "str": 879
+    },
+    "vulnerable_commit_id": {
+      "str": 879
+    },
+    "vulnerable_commit_message": {
+      "str": 879
+    },
+    "vulnerable_commit_url": {
+      "str": 879
+    },
+    "vulnerability_introducing_commit_id": {
+      "str": 879
+    },
+    "vulnerability_introducing_commit_message": {
+      "str": 879
+    },
+    "vulnerability_introducing_commit_url": {
+      "str": 879
+    },
+    "vulnerable_function_body": {
+      "str": 879
+    },
+    "non_vulnerable_function_body": {
+      "str": 879
+    },
+    "non_vulnerable_caller_graph": {
+      "dict": 879
+    },
+    "non_vulnerable_callee_graph": {
+      "dict": 879
+    },
+    "non_vulnerable_function_bodies": {
+      "dict": 879
+    },
+    "vulnerable_caller_graph": {
+      "dict": 879
+    },
+    "vulnerable_callee_graph": {
+      "dict": 879
+    },
+    "vulnerable_function_bodies": {
+      "dict": 879
+    }
+  }
+}

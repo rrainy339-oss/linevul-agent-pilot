@@ -1,0 +1,53 @@
+{
+  "case": "case03.py",
+  "model": "MiniMax-M4",
+  "calls": [
+    {
+      "status": 200,
+      "prompt_tokens": 2106,
+      "completion_tokens": 311,
+      "total_tokens": 2417,
+      "model": "MiniMax-M4",
+      "finish": "stop",
+      "elapsed_s": 3.9749969000113197
+    },
+    {
+      "status": 200,
+      "prompt_tokens": 2160,
+      "completion_tokens": 689,
+      "total_tokens": 2849,
+      "model": "MiniMax-M4",
+      "finish": "stop",
+      "elapsed_s": 9.008204000012483
+    },
+    {
+      "status": 200,
+      "prompt_tokens": 2127,
+      "completion_tokens": 1694,
+      "total_tokens": 3821,
+      "model": "MiniMax-M4",
+      "finish": "stop",
+      "elapsed_s": 20.168642200005706
+    },
+    {
+      "status": 200,
+      "prompt_tokens": 1343,
+      "completion_tokens": 142,
+      "total_tokens": 1485,
+      "model": "MiniMax-M4",
+      "finish": "stop",
+      "elapsed_s": 2.9194977000006475
+    }
+  ],
+  "status": "finished",
+  "reasoning_effort": "low",
+  "max_tokens": 8192,
+  "case03_local_lines": true,
+  "agent_s": 36.12828059997992,
+  "wall_s": 51.65714890000527,
+  "reports": 1,
+  "call_count": 4,
+  "prompt_tokens": 7736,
+  "completion_tokens": 2836,
+  "total_tokens": 10572
+}

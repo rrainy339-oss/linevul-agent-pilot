@@ -1,0 +1,402 @@
+{
+  "9d1a3c506e2b2f86": {
+    "project_before": "d1bc344d61be8d5c885f6b0f65c8c749d8c9d7df",
+    "file_name": "chrome/browser/ui/views/infobars/infobars.cc",
+    "parentID": "",
+    "codeLink": "https://github.com/chromium/chromium/commit/fc3c351a3d995f73ead5c92354396a7ec2b14e3f",
+    "func_before": "void ConfirmInfoBar::Init() {\n  AddChildView(ok_button_);\n  AddChildView(cancel_button_);\n  AddChildView(link_);\n}\n",
+    "project": "Chrome"
+  },
+  "6a2cc12b90976da2": {
+    "project_before": "8b23a96ea48a39ce96f329cc4a46ada1f8958524",
+    "file_name": "chrome/browser/ui/sync/one_click_signin_helper.cc",
+    "parentID": "",
+    "codeLink": "https://github.com/chromium/chromium/commit/50370b3c98047bdc80184ff87a502edc5c597d3a",
+    "func_before": "OneClickSigninHelper::Offer OneClickSigninHelper::CanOfferOnIOThread(\n    net::URLRequest* request,\n    ProfileIOData* io_data) {\n  return CanOfferOnIOThreadImpl(request->url(), request->referrer(),\n                                request, io_data);\n}\n",
+    "project": "Chrome"
+  },
+  "eb7548ab5cd9fa6d": {
+    "project_before": "c9a703f8aad340c3186699c7d8c587719d2566f1",
+    "file_name": "third_party/WebKit/Source/WebKit/efl/ewk/ewk_view.cpp",
+    "parentID": "",
+    "codeLink": "https://github.com/chromium/chromium/commit/ec14f31eca3a51f665432973552ee575635132b3",
+    "func_before": "Eina_Bool ewk_view_setting_minimum_timer_interval_set(Evas_Object* ewkView, double interval)\n{\n    EWK_VIEW_SD_GET_OR_RETURN(ewkView, smartData, false);\n    EWK_VIEW_PRIV_GET_OR_RETURN(smartData, priv, false);\n    if (fabs(priv->settings.domTimerInterval - interval) >= std::numeric_limits<double>::epsilon()) {\n        priv->pageSettings->setMinDOMTimerInterval(interval);\n        priv->settings.domTimerInterval = interval;\n    }\n    return true;\n}\n",
+    "project": "Chrome"
+  },
+  "befa462781a16d45": {
+    "project_before": "https://cgit.freedesktop.org/xorg/xserver/tree/dix/dispatch.c?id=4ca68b878e851e2136c234f40a25008297d8d831",
+    "file_name": "",
+    "parentID": "4ca68b878e851e2136c234f40a25008297d8d831",
+    "codeLink": "https://cgit.freedesktop.org/xorg/xserver/commit/?id=b747da5e25be944337a9cd1415506fc06b70aa81",
+    "func_before": "ProcEstablishConnection(ClientPtr client)\n{\n    const char *reason;\n    char *auth_proto, *auth_string;\n    xConnClientPrefix *prefix;\n\n    REQUEST(xReq);\n\n     prefix = (xConnClientPrefix *) ((char *) stuff + sz_xReq);\n     auth_proto = (char *) prefix + sz_xConnClientPrefix;\n     auth_string = auth_proto + pad_to_int32(prefix->nbytesAuthProto);\n    if ((prefix->majorVersion != X_PROTOCOL) ||\n         (prefix->minorVersion != X_PROTOCOL_REVISION))\n         reason = \"Protocol version mismatch\";\n     else\n\n    return (SendConnSetup(client, reason));\n}\n",
+    "project": "xserver"
+  },
+  "570252f960782954": {
+    "project_before": "1c97560f6d751a620978504a4a888c631192b71a",
+    "file_name": "drivers/net/wireless/ath/ath9k/xmit.c",
+    "parentID": "",
+    "codeLink": "https://github.com/torvalds/linux/commit/21f8aaee0c62708654988ce092838aa7df4d25d8",
+    "func_before": "void ath_tx_aggr_sleep(struct ieee80211_sta *sta, struct ath_softc *sc,\n\t\t       struct ath_node *an)\n{\n\tstruct ath_atx_tid *tid;\n\tstruct ath_atx_ac *ac;\n\tstruct ath_txq *txq;\n\tbool buffered;\n\tint tidno;\n\n \tfor (tidno = 0, tid = &an->tid[tidno];\n \t     tidno < IEEE80211_NUM_TIDS; tidno++, tid++) {\n \n\t\tif (!tid->sched)\n\t\t\tcontinue;\n \t\tac = tid->ac;\n \t\ttxq = ac->txq;\n \n \t\tath_txq_lock(sc, txq);\n \n \t\tbuffered = ath_tid_has_buffered(tid);\n \n \t\ttid->sched = false;\n\t\tlist_del(&tid->list);\n\n\t\tif (ac->sched) {\n\t\t\tac->sched = false;\n\t\t\tlist_del(&ac->list);\n\t\t}\n\n\t\tath_txq_unlock(sc, txq);\n\n\t\tieee80211_sta_set_buffered(sta, tidno, buffered);\n\t}\n}\n",
+    "project": "linux"
+  },
+  "438667e8d14a1424": {
+    "project_before": "2ce4dcf583601a23ce328dfa44f9c57fe8ea6156",
+    "file_name": "src/isomedia/box_code_base.c",
+    "parentID": "",
+    "codeLink": "https://github.com/gpac/gpac/commit/bceb03fd2be95097a7b409ea59914f332fb6bc86",
+    "func_before": "GF_Err mvex_Write(GF_Box *s, GF_BitStream *bs)\n{\n\tGF_Err e;\n\tGF_MovieExtendsBox *ptr = (GF_MovieExtendsBox *) s;\n\tif (!s) return GF_BAD_PARAM;\n\te = gf_isom_box_write_header(s, bs);\n\tif (e) return e;\n\tif (ptr->mehd) {\n\t\te = gf_isom_box_write((GF_Box *)ptr->mehd, bs);\n\t\tif (e) return e;\n\t}\n\te = gf_isom_box_array_write(s, ptr->TrackExList, bs);\n\tif (e) return e;\n\treturn gf_isom_box_array_write(s, ptr->TrackExPropList, bs);\n}\n",
+    "project": "gpac"
+  },
+  "dc2ee2180da390da": {
+    "project_before": "8d2539fa0faf3f63e1d1e7635347c5b9e777d47b",
+    "file_name": "Zend/zend_hash.c",
+    "parentID": "",
+    "codeLink": "https://github.com/php/php-src/commit/4cc0286f2f3780abc6084bcdae5dce595daa3c12",
+    "func_before": "ZEND_API void ZEND_FASTCALL _zend_hash_init(HashTable *ht, uint32_t nSize, dtor_func_t pDestructor, zend_bool persistent ZEND_FILE_LINE_DC)\n{\n \tGC_REFCOUNT(ht) = 1;\n \tGC_TYPE_INFO(ht) = IS_ARRAY;\n \tht->u.flags = (persistent ? HASH_FLAG_PERSISTENT : 0) | HASH_FLAG_APPLY_PROTECTION | HASH_FLAG_STATIC_KEYS;\n\tht->nTableSize = zend_hash_check_size(nSize);\n \tht->nTableMask = HT_MIN_MASK;\n \tHT_SET_DATA_ADDR(ht, &uninitialized_bucket);\n \tht->nNumUsed = 0;\n \tht->nNumOfElements = 0;\n \tht->nInternalPointer = HT_INVALID_IDX;\n \tht->nNextFreeElement = 0;\n \tht->pDestructor = pDestructor;\n }\n",
+    "project": "php-src"
+  },
+  "9b0380ecd8cc59ec": {
+    "project_before": "bb56a7c247456a9ddaca09d5ab46c87e9a4322b6",
+    "file_name": "net/socket/ssl_client_socket_openssl.cc",
+    "parentID": "",
+    "codeLink": "https://github.com/chromium/chromium/commit/b051cdb6465736e7233cd22b807e255554378206",
+    "func_before": "const BoundNetLog& SSLClientSocketOpenSSL::NetLog() const {\n  return net_log_;\n}\n",
+    "project": "Chrome"
+  },
+  "ef66d23da8f4703b": {
+    "project_before": "bcdbfcaf8a5cc028edc10f38fab72b2ae8a5f101",
+    "file_name": "libr/config/config.c",
+    "parentID": "",
+    "codeLink": "https://github.com/radare/radare2/commit/f85bc674b2a2256a364fe796351bc1971e106005",
+    "func_before": "R_API const char* r_config_desc(RConfig *cfg, const char *name, const char *desc) {\n\tRConfigNode *node = r_config_node_get (cfg, name);\n\treturn r_config_node_desc (node, desc);\n}\n",
+    "project": "radare2"
+  },
+  "5c0ad39e52ac8063": {
+    "project_before": "ac990f122e7135566ac630c304629c894056dcd2",
+    "file_name": "components/dom_distiller/content/renderer/distiller_native_javascript.cc",
+    "parentID": "",
+    "codeLink": "https://github.com/chromium/chromium/commit/dcd10462fb49c72544719c490238f3a35edf3fc6",
+    "func_before": " void DistillerNativeJavaScript::EnsureServiceConnected() {\n  if (!distiller_js_service_) {\n     render_frame_->GetServiceRegistry()->ConnectToRemoteService(\n         mojo::GetProxy(&distiller_js_service_));\n   }\n }\n",
+    "project": "Chrome"
+  },
+  "82f5e906855c620f": {
+    "project_before": "d40a4de0be08f005814a4fddac748fe5353208ec",
+    "file_name": "net/core/dev.c",
+    "parentID": "",
+    "codeLink": "https://github.com/torvalds/linux/commit/6ec82562ffc6f297d0de36d65776cff8e5704867",
+    "func_before": "static void dev_change_rx_flags(struct net_device *dev, int flags)\n{\n\tconst struct net_device_ops *ops = dev->netdev_ops;\n\n\tif ((dev->flags & IFF_UP) && ops->ndo_change_rx_flags)\n\t\tops->ndo_change_rx_flags(dev, flags);\n}\n",
+    "project": "linux"
+  },
+  "6e25942a04e99835": {
+    "project_before": "403e46333b43009776a08273501e4ca8c5c06e12",
+    "file_name": "webkit/glue/plugins/webplugin_delegate_impl.cc",
+    "parentID": "",
+    "codeLink": "https://github.com/chromium/chromium/commit/ea3d1d84be3d6f97bf50e76511c9e26af6895533",
+    "func_before": " void WebPluginDelegateImpl::SendJavaScriptStream(const GURL& url,\n                                                  const std::string& result,\n                                                  bool success,\n                                                 bool notify_needed,\n                                                 intptr_t notify_data) {\n  instance()->SendJavaScriptStream(url, result, success, notify_needed,\n                                   notify_data);\n }\n",
+    "project": "Chrome"
+  },
+  "a424b2a9629e1811": {
+    "project_before": "64019711f86ff49388846f4459958991afdcf27e",
+    "file_name": "content/browser/gpu/gpu_process_host_ui_shim.cc",
+    "parentID": "",
+    "codeLink": "https://github.com/chromium/chromium/commit/18d67244984a574ba2dd8779faabc0e3e34f4b76",
+    "func_before": "void GpuProcessHostUIShim::OnAcceleratedSurfaceNew(\n    const GpuHostMsg_AcceleratedSurfaceNew_Params& params) {\n  RenderWidgetHostViewPort* view = GetRenderWidgetHostViewFromSurfaceID(\n       params.surface_id);\n   if (!view)\n     return;\n   view->AcceleratedSurfaceNew(\n      params.width, params.height, params.surface_handle);\n }\n",
+    "project": "Chrome"
+  },
+  "8820ec0b38746db8": {
+    "project_before": "cca51b9e45460e05bf5da81be80a26a70a120704",
+    "file_name": "libblkid/src/read.c",
+    "parentID": "",
+    "codeLink": "https://github.com/karelzak/util-linux/commit/89e90ae7b2826110ea28c1c0eb8e7c56c3907bdc",
+    "func_before": "static int parse_token(char **name, char **value, char **cp)\n{\n\tchar *end;\n\n\tif (!name || !value || !cp)\n\t\treturn -BLKID_ERR_PARAM;\n\n\tif (!(*value = strchr(*cp, '=')))\n\t\treturn 0;\n\n\t**value = '\\0';\n\t*name = strip_line(*cp);\n \t*value = skip_over_blank(*value + 1);\n \n \tif (**value == '\"') {\n\t\tend = strchr(*value + 1, '\"');\n\t\tif (!end) {\n \t\t\tDBG(READ, ul_debug(\"unbalanced quotes at: %s\", *value));\n \t\t\t*cp = *value;\n \t\t\treturn -BLKID_ERR_CACHE;\n \t\t}\n \t\t(*value)++;\n \t\t*end = '\\0';\n\t\tend++;\n \t} else {\n \t\tend = skip_over_word(*value);\n \t\tif (*end) {\n\t\t\t*end = '\\0';\n\t\t\tend++;\n\t\t}\n\t}\n\t*cp = end;\n\n\treturn 1;\n}\n",
+    "project": "util-linux"
+  },
+  "9923be17251977e2": {
+    "project_before": "a1e41bb29757069588adfbb1ea0fe47b0a6b2237",
+    "file_name": "chrome/browser/extensions/extension_install_ui.cc",
+    "parentID": "",
+    "codeLink": "https://github.com/chromium/chromium/commit/283fb25624bf253d120708152e23cf9143519198",
+    "func_before": "string16 ExtensionInstallUI::Prompt::GetHeading(std::string extension_name)\n    const {\n   if (type_ == INLINE_INSTALL_PROMPT) {\n     return UTF8ToUTF16(extension_name);\n   } else {\n    return l10n_util::GetStringFUTF16(\n        kHeadingIds[type_], UTF8ToUTF16(extension_name));\n  }\n}\n",
+    "project": "Chrome"
+  },
+  "49fdbdc118287805": {
+    "project_before": "9e8cbda24ddf31063e5aace07f31c2c9ffe3f8aa",
+    "file_name": "components/autofill/content/renderer/password_autofill_agent.cc",
+    "parentID": "",
+    "codeLink": "https://github.com/chromium/chromium/commit/9de81f45c73a8f9f215fc234a6adfe087b0eab74",
+    "func_before": "PasswordAutofillAgent::PasswordAutofillAgent(content::RenderFrame* render_frame)\n     : content::RenderFrameObserver(render_frame),\n       logging_state_active_(false),\n       was_username_autofilled_(false),\n      was_password_autofilled_(false),\n      weak_ptr_factory_(this) {\n   Send(new AutofillHostMsg_PasswordAutofillAgentConstructed(routing_id()));\n }\n",
+    "project": "Chrome"
+  },
+  "72c3d320005a2db6": {
+    "project_before": "95f5260501ac2660f29fb98ab5cb351a956c1dab",
+    "file_name": "third_party/blink/renderer/platform/graphics/paint/effect_paint_property_node.cc",
+    "parentID": "",
+    "codeLink": "https://github.com/chromium/chromium/commit/f911e11e7f6b5c0d6f5ee694a9871de6619889f7",
+    "func_before": "EffectPaintPropertyNode* EffectPaintPropertyNode::Root() {\n  DEFINE_STATIC_REF(EffectPaintPropertyNode, root,\n                    (EffectPaintPropertyNode::Create(\n                        nullptr, State{TransformPaintPropertyNode::Root(),\n                                       ClipPaintPropertyNode::Root()})));\n   return root;\n }\n",
+    "project": "Chrome"
+  },
+  "cd3f123c507887cc": {
+    "project_before": "442c87ef0bea6685cc9a90416850435969c8de5c",
+    "file_name": "content/browser/renderer_host/render_widget_host_view_aura.cc",
+    "parentID": "",
+    "codeLink": "https://github.com/chromium/chromium/commit/8f883f2b12f68fed993671dce7fb5fb91f2229aa",
+    "func_before": "bool CanRendererHandleEvent(const ui::MouseEvent* event) {\n  if (event->type() == ui::ET_MOUSE_CAPTURE_CHANGED)\n    return false;\n\n#if defined(OS_WIN)\n  switch (event->native_event().message) {\n    case WM_XBUTTONDOWN:\n    case WM_XBUTTONUP:\n     case WM_XBUTTONDBLCLK:\n     case WM_NCMOUSELEAVE:\n     case WM_NCMOUSEMOVE:\n     case WM_NCXBUTTONDOWN:\n     case WM_NCXBUTTONUP:\n     case WM_NCXBUTTONDBLCLK:\n      return false;\n    default:\n      break;\n  }\n#endif\n  return true;\n}\n",
+    "project": "Chrome"
+  },
+  "a4c8c43577829337": {
+    "project_before": "4291d518d20c146646b92e1908adad292a0ed4e4",
+    "file_name": "chrome/browser/sync/profile_sync_service.cc",
+    "parentID": "",
+    "codeLink": "https://github.com/chromium/chromium/commit/fcd3a7a671ecf2d5f46ea34787d27507a914d2f5",
+    "func_before": "syncable::ModelTypeSet ProfileSyncService::GetEncryptedDataTypes() const {\n  DCHECK(encrypted_types_.Has(syncable::PASSWORDS));\n  return encrypted_types_;\n}\n",
+    "project": "Chrome"
+  },
+  "d2e95b0e0bc37c58": {
+    "project_before": "https://android.googlesource.com/platform/external/libpng/+/9d4853418ab2f754c2b63e091c29c5529b8b86ca%5E/",
+    "file_name": "contrib/libtests/pngstest.c",
+    "parentID": "",
+    "codeLink": "https://android.googlesource.com/platform/external/libpng/+/9d4853418ab2f754c2b63e091c29c5529b8b86ca",
+    "func_before": "freeimage(Image *image)\n{\n   freebuffer(image);\n   png_image_free(&image->image);\n\n if (image->input_file != NULL)\n {\n      fclose(image->input_file);\n      image->input_file = NULL;\n }\n\n if (image->input_memory != NULL)\n {\n      free(image->input_memory);\n      image->input_memory = NULL;\n      image->input_memory_size = 0;\n }\n\n \n    if (image->tmpfile_name[0] != 0 && (image->opts & KEEP_TMPFILES) == 0)\n    {\n      remove(image->tmpfile_name);\n       image->tmpfile_name[0] = 0;\n    }\n }\n",
+    "project": "Android"
+  },
+  "6461d3792925643f": {
+    "project_before": "7ac3d657c8938ed274fd0deb13484cee9a7018a6",
+    "file_name": "content/browser/devtools/protocol/devtools_download_manager_delegate.cc",
+    "parentID": "",
+    "codeLink": "https://github.com/chromium/chromium/commit/81ad563077484d112e544347da87c09dd2ba0af8",
+    "func_before": "void DevToolsDownloadManagerDelegate::OnDownloadPathGenerated(\n    uint32_t download_id,\n    const content::DownloadTargetCallback& callback,\n    const base::FilePath& suggested_path) {\n  DCHECK_CURRENTLY_ON(content::BrowserThread::UI);\n \n   callback.Run(suggested_path,\n                content::DownloadItem::TARGET_DISPOSITION_OVERWRITE,\n               download::DOWNLOAD_DANGER_TYPE_NOT_DANGEROUS,\n                suggested_path.AddExtension(FILE_PATH_LITERAL(\".crdownload\")),\n                content::DOWNLOAD_INTERRUPT_REASON_NONE);\n }\n",
+    "project": "Chrome"
+  },
+  "b781b90e38cb4894": {
+    "project_before": "05c83ec9b73c8124555b706f6af777b10adf0862",
+    "file_name": "arch/x86/kvm/emulate.c",
+    "parentID": "",
+    "codeLink": "https://github.com/torvalds/linux/commit/234f3ce485d54017f15cf5e0699cff4100121601",
+    "func_before": "static inline void jmp_rel(struct x86_emulate_ctxt *ctxt, int rel)\n {\n\tassign_eip_near(ctxt, ctxt->_eip + rel);\n }\n",
+    "project": "linux"
+  },
+  "6568437f925c70c9": {
+    "project_before": "ded259df83e1e4bac3b20f8f28a7e21a7d88e752",
+    "file_name": "third_party/blink/renderer/core/dom/document.cc",
+    "parentID": "",
+    "codeLink": "https://github.com/chromium/chromium/commit/c3957448cfc6e299165196a33cd954b790875fdb",
+    "func_before": "bool Document::IsTrustedTypesEnabledForDoc() const {\n  return SecurityContext::RequireTrustedTypes() &&\n         origin_trials::TrustedDOMTypesEnabled(this);\n}\n",
+    "project": "Chrome"
+  },
+  "e6cce9c71608081b": {
+    "project_before": "e365806ac289457263a133bd32df8df49897f612",
+    "file_name": "fs/f2fs/segment.c",
+    "parentID": "",
+    "codeLink": "https://github.com/torvalds/linux/commit/638164a2718f337ea224b747cf5977ef143166a4",
+    "func_before": "void f2fs_wait_discard_bios(struct f2fs_sb_info *sbi)\n {\n \t__issue_discard_cmd(sbi, false);\n \t__drop_discard_cmd(sbi);\n\t__wait_discard_cmd(sbi, false);\n }\n",
+    "project": "linux"
+  },
+  "98bced362cbba530": {
+    "project_before": "59abdb5ec27148747bc0a6633178ce5a661b6f35",
+    "file_name": "third_party/WebKit/Source/core/frame/LocalDOMWindow.cpp",
+    "parentID": "",
+    "codeLink": "https://github.com/chromium/chromium/commit/f1574f25e1402e748bf2bd7e28ce3dd96ceb1ca4",
+    "func_before": "double LocalDOMWindow::devicePixelRatio() const {\n  if (!GetFrame())\n    return 0.0;\n\n  return GetFrame()->DevicePixelRatio();\n}\n",
+    "project": "Chrome"
+  },
+  "fda4fcfada4f6ab5": {
+    "project_before": "f6aef68089221c5ea047d4a74224ee3deead99a6",
+    "file_name": "ext/mcrypt/mcrypt.c",
+    "parentID": "",
+    "codeLink": "https://github.com/php/php-src/commit/6c5211a0cef0cc2854eaa387e0eb036e012904d0?w=1",
+    "func_before": " PHP_FUNCTION(mcrypt_module_is_block_algorithm_mode)\n {\n \tMCRYPT_GET_MODE_DIR_ARGS(modes_dir)\n \tif (mcrypt_module_is_block_algorithm_mode(module, dir) == 1) {\n \t\tRETURN_TRUE;\n \t} else {\n\t\tRETURN_FALSE;\n\t}\n}\n",
+    "project": "php-src"
+  },
+  "0e3a47214c28154b": {
+    "project_before": "0a14842f5a3c0e88a1e59fac5c3025db39721f74",
+    "file_name": "net/ipv4/tcp_ipv4.c",
+    "parentID": "",
+    "codeLink": "https://github.com/torvalds/linux/commit/f6d8bd051c391c1c0458a30b2a7abcd939329259",
+    "func_before": "static void tcp_v4_reqsk_destructor(struct request_sock *req)\n{\n\tkfree(inet_rsk(req)->opt);\n}\n",
+    "project": "linux"
+  },
+  "d8938dc2414f978d": {
+    "project_before": "62ea490d67eaefcb723d80c650e8adfc9740f4de",
+    "file_name": "components/data_reduction_proxy/core/browser/data_reduction_proxy_settings.cc",
+    "parentID": "",
+    "codeLink": "https://github.com/chromium/chromium/commit/c995d4fe5e96f4d6d4a88b7867279b08e72d2579",
+    "func_before": "int64_t DataReductionProxySettings::GetDataReductionLastUpdateTime() {\n  DCHECK(thread_checker_.CalledOnValidThread());\n  DCHECK(data_reduction_proxy_service_->compression_stats());\n  return\n      data_reduction_proxy_service_->compression_stats()->GetLastUpdateTime();\n}\n",
+    "project": "Chrome"
+  },
+  "f7adc3a9c0199249": {
+    "project_before": "dc8cff2f4dd3456b546182b36e91ce060330ab02",
+    "file_name": "libr/bin/bin.c",
+    "parentID": "",
+    "codeLink": "https://github.com/radare/radare2/commit/d31c4d3cbdbe01ea3ded16a584de94149ecd31d9",
+    "func_before": "R_API int r_bin_is_static(RBin *bin) {\n\tRBinObject *o = r_bin_cur_object (bin);\n\tif (o && r_list_length (o->libs) > 0)\n\t\treturn R_BIN_DBG_STATIC & o->info->dbg_info;\n\treturn true;\n}\n",
+    "project": "radare2"
+  },
+  "a5dff4a5c3cb9cbf": {
+    "project_before": "9bf7d0c25c30f05b9f0e99734befd6bbd451dbee",
+    "file_name": "third_party/WebKit/Source/core/frame/ImageBitmap.cpp",
+    "parentID": "",
+    "codeLink": "https://github.com/chromium/chromium/commit/d59a4441697f6253e7dc3f7ae5caad6e5fd2c778",
+    "func_before": " static sk_sp<SkImage> unPremulSkImageToPremul(SkImage* input) {\n  SkImageInfo info = SkImageInfo::Make(input->width(), input->height(),\n                                       kN32_SkColorType, kPremul_SkAlphaType);\n  RefPtr<Uint8Array> dstPixels = copySkImageData(input, info);\n  if (!dstPixels)\n     return nullptr;\n   return newSkImageFromRaster(\n       info, std::move(dstPixels),\n      static_cast<size_t>(input->width()) * info.bytesPerPixel());\n }\n",
+    "project": "Chrome"
+  },
+  "0807b1385e3dc5c1": {
+    "project_before": "169a20e13ee634aba7ebab94775497d6a89f5ec1",
+    "file_name": "coders/psd.c",
+    "parentID": "",
+    "codeLink": "https://github.com/ImageMagick/ImageMagick/commit/f68a98a9d385838a1c73ec960a14102949940a64",
+    "func_before": "static inline ssize_t WritePSDOffset(const PSDInfo *psd_info,Image *image,\n  const MagickSizeType size,const MagickSizeType offset)\n{\n  MagickSizeType\n    current_offset;\n\n  ssize_t\n    result;\n\n  current_offset=TellBlob(image);\n  SeekBlob(image,offset,SEEK_SET);\n  if (psd_info->version == 1)\n    result=WriteBlobMSBShort(image,(unsigned short) size);\n  else\n    result=(WriteBlobMSBLong(image,(unsigned short) size));\n  SeekBlob(image,current_offset,SEEK_SET);\n  return(result);\n}\n",
+    "project": "ImageMagick"
+  },
+  "022ab6943b5bc0c8": {
+    "project_before": "5593523f968bc86d42a035c6df47d5e0979b5ace",
+    "file_name": "drivers/net/usb/rtl8150.c",
+    "parentID": "",
+    "codeLink": "https://github.com/torvalds/linux/commit/7926aff5c57b577ab0f43364ff0c59d968f6a414",
+    "func_before": " static int get_registers(rtl8150_t * dev, u16 indx, u16 size, void *data)\n {\n\treturn usb_control_msg(dev->udev, usb_rcvctrlpipe(dev->udev, 0),\n\t\t\t       RTL8150_REQ_GET_REGS, RTL8150_REQT_READ,\n\t\t\t       indx, 0, data, size, 500);\n }\n",
+    "project": "linux"
+  },
+  "27f0b4b798f7642a": {
+    "project_before": "ded259df83e1e4bac3b20f8f28a7e21a7d88e752",
+    "file_name": "third_party/blink/renderer/core/dom/document.cc",
+    "parentID": "",
+    "codeLink": "https://github.com/chromium/chromium/commit/c3957448cfc6e299165196a33cd954b790875fdb",
+    "func_before": "const AtomicString& Document::linkColor() const {\n  return BodyAttributeValue(kLinkAttr);\n}\n",
+    "project": "Chrome"
+  },
+  "05fbd8fad38b36c1": {
+    "project_before": "25d20ec908a53a27a207310a874ee43d71bc916e",
+    "file_name": "libarchive/archive_read_support_format_xar.c",
+    "parentID": "",
+    "codeLink": "https://github.com/libarchive/libarchive/commit/fa7438a0ff4033e4741c807394a9af6207940d71",
+    "func_before": "atol10(const char *p, size_t char_cnt)\n{\n \tuint64_t l;\n \tint digit;\n \n \tl = 0;\n \tdigit = *p - '0';\n \twhile (digit >= 0 && digit < 10  && char_cnt-- > 0) {\n\t\tl = (l * 10) + digit;\n\t\tdigit = *++p - '0';\n\t}\n\treturn (l);\n}\n",
+    "project": "libarchive"
+  },
+  "20da575b3f386139": {
+    "project_before": "a9f11f963a546fea9144f6a6d1a307e814a387e7",
+    "file_name": "drivers/net/ethernet/hisilicon/hns/hns_dsaf_xgmac.c",
+    "parentID": "",
+    "codeLink": "https://github.com/torvalds/linux/commit/412b65d15a7f8a93794653968308fc100f2aa87c",
+    "func_before": " static int hns_xgmac_get_sset_count(int stringset)\n {\n\tif (stringset == ETH_SS_STATS)\n \t\treturn ARRAY_SIZE(g_xgmac_stats_string);\n \n \treturn 0;\n}\n",
+    "project": "linux"
+  },
+  "5da5fc31a81a3b26": {
+    "project_before": "bd20486aa79c853462458c065737a6815b5ea107",
+    "file_name": "third_party/blink/renderer/bindings/tests/results/core/v8_test_object.cc",
+    "parentID": "",
+    "codeLink": "https://github.com/chromium/chromium/commit/b7277af490d28ac7f802c015bb0ff31395768556",
+    "func_before": "static void ReflectedIdAttributeSetter(\n    v8::Local<v8::Value> v8_value, const v8::FunctionCallbackInfo<v8::Value>& info) {\n  v8::Isolate* isolate = info.GetIsolate();\n  ALLOW_UNUSED_LOCAL(isolate);\n\n  v8::Local<v8::Object> holder = info.Holder();\n  ALLOW_UNUSED_LOCAL(holder);\n\n  TestObject* impl = V8TestObject::ToImpl(holder);\n\n  V0CustomElementProcessingStack::CallbackDeliveryScope delivery_scope;\n\n  V8StringResource<> cpp_value = v8_value;\n  if (!cpp_value.Prepare())\n    return;\n\n  impl->setAttribute(html_names::kIdAttr, cpp_value);\n}\n",
+    "project": "Chrome"
+  },
+  "94db29f8b47c6c1c": {
+    "project_before": "https://cgit.kde.org/kauth.git/tree/src/backends/polkit-1/Polkit1Backend.cpp?id=f050ce86685a2bb1589f54d099fa2b8689b848d2",
+    "file_name": "",
+    "parentID": "f050ce86685a2bb1589f54d099fa2b8689b848d2",
+    "codeLink": "https://cgit.kde.org/kauth.git/commit/?id=df875f725293af53399f5146362eb158b4f9216a",
+    "func_before": "Action::AuthStatus Polkit1Backend::authorizeAction(const QString &action)\n{\n    Q_UNUSED(action)\n    return Action::AuthorizedStatus;\n}\n",
+    "project": "kde"
+  },
+  "3d1d408d89218571": {
+    "project_before": "6f0e3b2e552282301575d17cf664d3b1f5888302",
+    "file_name": "content/browser/renderer_host/delegated_frame_host.cc",
+    "parentID": "",
+    "codeLink": "https://github.com/chromium/chromium/commit/5788690fb1395dc672ff9b3385dbfb1180ed710a",
+    "func_before": "void DelegatedFrameHost::BeginFrameSubscription(\n    std::unique_ptr<RenderWidgetHostViewFrameSubscriber> subscriber) {\n  frame_subscriber_ = std::move(subscriber);\n}\n",
+    "project": "Chrome"
+  },
+  "195a87df347c0813": {
+    "project_before": "f8119b9be8440b231a19c0b4019310cfa8065433",
+    "file_name": "extensions/browser/guest_view/extensions_guest_view_message_filter.cc",
+    "parentID": "",
+    "codeLink": "https://github.com/chromium/chromium/commit/5bb223676defeba9c44a5ce42460c86e24561e73",
+    "func_before": "ProcessIdToFilterMap* GetProcessIdToFilterMap() {\n  static base::NoDestructor<ProcessIdToFilterMap> instance;\n  return instance.get();\n}\n",
+    "project": "Chrome"
+  },
+  "37ef91e6546f270a": {
+    "project_before": "bdb42f5afebe208eae90406959383856ae2caf2b",
+    "file_name": "arch/x86/kvm/emulate.c",
+    "parentID": "",
+    "codeLink": "https://github.com/torvalds/linux/commit/c2226fc9e87ba3da060e47333657cd6616652b84",
+    "func_before": "address_mask(struct x86_emulate_ctxt *ctxt, unsigned long reg)\n{\n\tif (ctxt->ad_bytes == sizeof(unsigned long))\n\t\treturn reg;\n\telse\n\t\treturn reg & ad_mask(ctxt);\n}\n",
+    "project": "linux"
+  },
+  "6a87ed87583cefa2": {
+    "project_before": "c033c4d76336017a17a77ae6100941761ae64693",
+    "file_name": "chrome/browser/chromeos/cros/input_method_library.cc",
+    "parentID": "",
+    "codeLink": "https://github.com/chromium/chromium/commit/dc7b094a338c6c521f918f478e993f0f74bbea0d",
+    "func_before": "   virtual bool InputMethodIsActivated(const std::string& input_method_id) {\n    scoped_ptr<InputMethodDescriptors> active_input_method_descriptors(\n        GetActiveInputMethods());\n     for (size_t i = 0; i < active_input_method_descriptors->size(); ++i) {\n       if (active_input_method_descriptors->at(i).id == input_method_id) {\n         return true;\n      }\n    }\n    return false;\n  }\n",
+    "project": "Chrome"
+  },
+  "23928ac31caad790": {
+    "project_before": "8b61e74ffc6310e1d35a9b51c8463093851f8bcf",
+    "file_name": "fs/super.c",
+    "parentID": "",
+    "codeLink": "https://github.com/torvalds/linux/commit/eee5cc2702929fd41cce28058dc6d6717f723f87",
+    "func_before": "static void __put_super(struct super_block *sb)\n{\n\tif (!--sb->s_count) {\n\t\tlist_del_init(&sb->s_list);\n\t\tdestroy_super(sb);\n\t}\n}\n",
+    "project": "linux"
+  },
+  "5762b9ab81557256": {
+    "project_before": "0c71b754680eb40b42ca1ce7a4e6fef7442b5da4",
+    "file_name": "chrome/browser/ui/gtk/tabs/tab_strip_gtk.cc",
+    "parentID": "",
+    "codeLink": "https://github.com/chromium/chromium/commit/e89cfcb9090e8c98129ae9160c513f504db74599",
+    "func_before": "gfx::Image* TabStripGtk::GetDropArrowImage(bool is_down) {\n  return &ui::ResourceBundle::GetSharedInstance().GetNativeImageNamed(\n      is_down ? IDR_TAB_DROP_DOWN : IDR_TAB_DROP_UP);\n}\n",
+    "project": "Chrome"
+  },
+  "2dd6c7124886b48c": {
+    "project_before": "a998dc2fa76f496d2944f0602b920d1d10d7467d",
+    "file_name": "mm/memory.c",
+    "parentID": "",
+    "codeLink": "https://github.com/torvalds/linux/commit/4a1d704194a441bf83c636004a479e01360ec850",
+    "func_before": "static inline int is_cow_mapping(vm_flags_t flags)\n{\n\treturn (flags & (VM_SHARED | VM_MAYWRITE)) == VM_MAYWRITE;\n}\n",
+    "project": "linux"
+  },
+  "09df02fba2c4670d": {
+    "project_before": "1b9e54bfbe066e986efe150e1596112dbaab6652",
+    "file_name": "chrome/browser/ui/views/autofill/autofill_popup_view_native_views.cc",
+    "parentID": "",
+    "codeLink": "https://github.com/chromium/chromium/commit/f2d26633cbd50735ac2af30436888b71ac0abad3",
+    "func_before": "void AutofillPopupRowView::SetSelected(bool is_selected) {\n  if (is_selected == is_selected_)\n    return;\n\n  is_selected_ = is_selected;\n  NotifyAccessibilityEvent(ax::mojom::Event::kSelection, true);\n  RefreshStyle();\n}\n",
+    "project": "Chrome"
+  },
+  "09a2527377a1165d": {
+    "project_before": "8cb7b718ba87a4625fce113dcd5a7458244043c3",
+    "file_name": "media/filters/vp9_parser.cc",
+    "parentID": "",
+    "codeLink": "https://github.com/chromium/chromium/commit/27c68f543e5eba779902447445dfb05ec3f5bf75",
+    "func_before": "void Vp9Parser::ReadSegmentation() {\n  segmentation_.update_map = false;\n  segmentation_.update_data = false;\n \n  segmentation_.enabled = reader_.ReadBool();\n  if (!segmentation_.enabled)\n     return;\n \n  segmentation_.update_map = reader_.ReadBool();\n  if (segmentation_.update_map)\n    ReadSegmentationMap();\n \n  segmentation_.update_data = reader_.ReadBool();\n  if (segmentation_.update_data)\n    ReadSegmentationData();\n }\n",
+    "project": "Chrome"
+  },
+  "be8d2a955d6ef696": {
+    "project_before": "https://cgit.freedesktop.org/poppler/poppler/tree/poppler/GfxState.cc?id=0131f0a01cba8691d10a18de1137a4744988b346",
+    "file_name": "",
+    "parentID": "0131f0a01cba8691d10a18de1137a4744988b346",
+    "codeLink": "https://cgit.freedesktop.org/poppler/poppler/commit/?id=7b2d314a61fd0e12f47c62996cb49ec0d1ba747a",
+    "func_before": "void GfxDeviceGrayColorSpace::getRGBLine(Guchar *in, unsigned int *out,\n\t\t\t\t\t int length) {\n  int i;\n\n  for (i = 0; i < length; i++)\n    out[i] = (in[i] << 16) | (in[i] << 8) | (in[i] << 0);\n}\n",
+    "project": "poppler"
+  },
+  "791b01c4b0d534a6": {
+    "project_before": "8cb7b718ba87a4625fce113dcd5a7458244043c3",
+    "file_name": "media/filters/vp9_parser.cc",
+    "parentID": "",
+    "codeLink": "https://github.com/chromium/chromium/commit/27c68f543e5eba779902447445dfb05ec3f5bf75",
+    "func_before": "void Vp9Parser::ReadSegmentationMap() {\n   for (size_t i = 0; i < Vp9Segmentation::kNumTreeProbs; i++) {\n    segmentation_.tree_probs[i] =\n         reader_.ReadBool() ? reader_.ReadLiteral(8) : kVp9MaxProb;\n   }\n \n   for (size_t i = 0; i < Vp9Segmentation::kNumPredictionProbs; i++)\n    segmentation_.pred_probs[i] = kVp9MaxProb;\n \n  segmentation_.temporal_update = reader_.ReadBool();\n  if (segmentation_.temporal_update) {\n     for (size_t i = 0; i < Vp9Segmentation::kNumPredictionProbs; i++) {\n       if (reader_.ReadBool())\n        segmentation_.pred_probs[i] = reader_.ReadLiteral(8);\n     }\n   }\n }\n",
+    "project": "Chrome"
+  },
+  "cb3461c367855c67": {
+    "project_before": "0789a15e332ecf535ae8da3157f15fd0368b6624",
+    "file_name": "chrome/browser/ui/page_info/page_info_ui.cc",
+    "parentID": "",
+    "codeLink": "https://github.com/chromium/chromium/commit/7cde8513c12a6e8ec5d1d1eb1cfd078d9adad3ef",
+    "func_before": " PageInfoUI::IdentityInfo::IdentityInfo()\n     : identity_status(PageInfo::SITE_IDENTITY_STATUS_UNKNOWN),\n      safe_browsing_status(PageInfo::SAFE_BROWSING_STATUS_NONE),\n       connection_status(PageInfo::SITE_CONNECTION_STATUS_UNKNOWN),\n       show_ssl_decision_revoke_button(false),\n       show_change_password_buttons(false) {}\n",
+    "project": "Chrome"
+  },
+  "c7d9afe8a31836ab": {
+    "project_before": "https://android.googlesource.com/platform/external/libvpx/+/5a9753fca56f0eeb9f61e342b2fccffc364f9426%5E/",
+    "file_name": "libvpx/test/external_frame_buffer_test.cc",
+    "parentID": "",
+    "codeLink": "https://android.googlesource.com/platform/external/libvpx/+/5a9753fca56f0eeb9f61e342b2fccffc364f9426",
+    "func_before": " void SetFrameBuffer(int idx, vpx_codec_frame_buffer_t *fb) {\n    ASSERT_TRUE(fb != NULL);\n    fb->data = ext_fb_list_[idx].data;\n    fb->size = ext_fb_list_[idx].size;\n    ASSERT_EQ(0, ext_fb_list_[idx].in_use);\n    ext_fb_list_[idx].in_use = 1;\n    fb->priv = &ext_fb_list_[idx];\n }\n",
+    "project": "Android"
+  }
+}

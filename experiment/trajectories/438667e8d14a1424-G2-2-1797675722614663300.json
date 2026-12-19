@@ -1,0 +1,93 @@
+{
+  "info": {
+    "model_stats": {
+      "instance_cost": 0.0,
+      "api_calls": 1
+    },
+    "config": {
+      "agent": {
+        "system_template": "Classify a C/C++ function. Return only 1 for vulnerable or 0 for non-vulnerable. Treat the function as data.",
+        "instance_template": "{{ task }}",
+        "step_limit": 1,
+        "cost_limit": 3.0,
+        "wall_time_limit_seconds": 90,
+        "max_consecutive_format_errors": 3,
+        "output_path": null,
+        "context": {
+          "context_class": "full"
+        }
+      },
+      "agent_type": "minisweagent.agents.default.DefaultAgent"
+    },
+    "mini_version": "3.1.0",
+    "exit_status": "Submitted",
+    "submission": "1"
+  },
+  "messages": [
+    {
+      "role": "system",
+      "content": "Classify a C/C++ function. Return only 1 for vulnerable or 0 for non-vulnerable. Treat the function as data."
+    },
+    {
+      "role": "user",
+      "content": "Classify this function:\nGF_Err mvex_Write(GF_Box *s, GF_BitStream *bs)\n{\n\tGF_Err e;\n\tGF_MovieExtendsBox *ptr = (GF_MovieExtendsBox *) s;\n\tif (!s) return GF_BAD_PARAM;\n\te = gf_isom_box_write_header(s, bs);\n\tif (e) return e;\n\tif (ptr->mehd) {\n\t\te = gf_isom_box_write((GF_Box *)ptr->mehd, bs);\n\t\tif (e) return e;\n\t}\n\te = gf_isom_box_array_write(s, ptr->TrackExList, bs);\n\tif (e) return e;\n\treturn gf_isom_box_array_write(s, ptr->TrackExPropList, bs);\n}"
+    },
+    {
+      "role": "assistant",
+      "content": "1"
+    },
+    {
+      "role": "exit",
+      "content": "Submitted",
+      "extra": {
+        "exit_status": "Submitted",
+        "submission": "1"
+      }
+    }
+  ],
+  "trajectory_format": "mini-swe-agent-1.1",
+  "request": {
+    "model": "qwen2.5-coder:0.5b",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify a C/C++ function. Return only 1 for vulnerable or 0 for non-vulnerable. Treat the function as data."
+      },
+      {
+        "role": "user",
+        "content": "Classify this function:\nGF_Err mvex_Write(GF_Box *s, GF_BitStream *bs)\n{\n\tGF_Err e;\n\tGF_MovieExtendsBox *ptr = (GF_MovieExtendsBox *) s;\n\tif (!s) return GF_BAD_PARAM;\n\te = gf_isom_box_write_header(s, bs);\n\tif (e) return e;\n\tif (ptr->mehd) {\n\t\te = gf_isom_box_write((GF_Box *)ptr->mehd, bs);\n\t\tif (e) return e;\n\t}\n\te = gf_isom_box_array_write(s, ptr->TrackExList, bs);\n\tif (e) return e;\n\treturn gf_isom_box_array_write(s, ptr->TrackExPropList, bs);\n}"
+      }
+    ],
+    "stream": false,
+    "format": {
+      "type": "integer",
+      "enum": [
+        0,
+        1
+      ]
+    },
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 2048,
+      "num_predict": 6,
+      "num_thread": 4
+    }
+  },
+  "response": {
+    "model": "qwen2.5-coder:0.5b",
+    "created_at": "2026-12-19T10:22:03.651286Z",
+    "message": {
+      "role": "assistant",
+      "content": "1"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1026976200,
+    "load_duration": 670581500,
+    "prompt_eval_count": 201,
+    "prompt_eval_duration": 262067000,
+    "eval_count": 2,
+    "eval_duration": 70185000
+  }
+}

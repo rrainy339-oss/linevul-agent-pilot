@@ -1,0 +1,7 @@
+{
+  "torch": "2.12.1+cpu",
+  "cuda": false,
+  "device": "cpu",
+  "batch_size": 1,
+  "release": "00e8f9ad6a74cac59a21354da093a6845af7b1af"
+}

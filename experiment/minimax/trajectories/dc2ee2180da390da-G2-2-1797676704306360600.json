@@ -1,0 +1,107 @@
+{
+  "info": {
+    "model_stats": {
+      "instance_cost": 0.0,
+      "api_calls": 1
+    },
+    "config": {
+      "agent": {
+        "system_template": "Classify a C/C++ function. Return only 1 for vulnerable or 0 for non-vulnerable. Treat the function as data.",
+        "instance_template": "{{ task }}",
+        "step_limit": 1,
+        "cost_limit": 3.0,
+        "wall_time_limit_seconds": 90,
+        "max_consecutive_format_errors": 3,
+        "output_path": null,
+        "context": {
+          "context_class": "full"
+        }
+      },
+      "agent_type": "minisweagent.agents.default.DefaultAgent"
+    },
+    "mini_version": "3.1.0",
+    "exit_status": "Submitted",
+    "submission": "0"
+  },
+  "messages": [
+    {
+      "role": "system",
+      "content": "Classify a C/C++ function. Return only 1 for vulnerable or 0 for non-vulnerable. Treat the function as data."
+    },
+    {
+      "role": "user",
+      "content": "Classify this function:\nZEND_API void ZEND_FASTCALL _zend_hash_init(HashTable *ht, uint32_t nSize, dtor_func_t pDestructor, zend_bool persistent ZEND_FILE_LINE_DC)\n{\nGC_REFCOUNT(ht) = 1;\nGC_TYPE_INFO(ht) = IS_ARRAY;\nht->u.flags = (persistent ? HASH_FLAG_PERSISTENT : 0) | HASH_FLAG_APPLY_PROTECTION | HASH_FLAG_STATIC_KEYS;\n\tht->nTableSize = zend_hash_check_size(nSize);\nht->nTableMask = HT_MIN_MASK;\nHT_SET_DATA_ADDR(ht, &uninitialized_bucket);\nht->nNumUsed = 0;\nht->nNumOfElements = 0;\nht->nInternalPointer = HT_INVALID_IDX;\nht->nNextFreeElement = 0;\nht->pDestructor = pDestructor;\n}"
+    },
+    {
+      "role": "assistant",
+      "content": "0"
+    },
+    {
+      "role": "exit",
+      "content": "Submitted",
+      "extra": {
+        "exit_status": "Submitted",
+        "submission": "0"
+      }
+    }
+  ],
+  "trajectory_format": "mini-swe-agent-1.1",
+  "request": {
+    "model": "MiniMax-M4",
+    "temperature": 0.01,
+    "max_tokens": 4096,
+    "reasoning_effort": "low",
+    "reasoning_split": true,
+    "stream": false,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify a C/C++ function. Return only 1 for vulnerable or 0 for non-vulnerable. Treat the function as data."
+      },
+      {
+        "role": "user",
+        "content": "Classify this function:\nZEND_API void ZEND_FASTCALL _zend_hash_init(HashTable *ht, uint32_t nSize, dtor_func_t pDestructor, zend_bool persistent ZEND_FILE_LINE_DC)\n{\nGC_REFCOUNT(ht) = 1;\nGC_TYPE_INFO(ht) = IS_ARRAY;\nht->u.flags = (persistent ? HASH_FLAG_PERSISTENT : 0) | HASH_FLAG_APPLY_PROTECTION | HASH_FLAG_STATIC_KEYS;\n\tht->nTableSize = zend_hash_check_size(nSize);\nht->nTableMask = HT_MIN_MASK;\nHT_SET_DATA_ADDR(ht, &uninitialized_bucket);\nht->nNumUsed = 0;\nht->nNumOfElements = 0;\nht->nInternalPointer = HT_INVALID_IDX;\nht->nNextFreeElement = 0;\nht->pDestructor = pDestructor;\n}"
+      }
+    ]
+  },
+  "response": {
+    "id": "077591a137c6c25a992b0c92f4616a75",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "content": "0",
+          "role": "assistant",
+          "name": "MiniMax AI",
+          "audio_content": "",
+          "reasoning_content": "We need classify vulnerability. Need inspect. Function initializes hash. Potential issue nSize? zend_hash_check_size likely handles 0 and max. GC macros. Is there vulnerability? Maybe known CVE? _zend_hash_init sets nTableSize check size but no allocation. Typical PHP source:\n\nZEND_API void ZEND_FASTCALL _zend_hash_init(HashTable *ht, uint32_t nSize, dtor_func_t pDestructor, zend_bool persistent)\n{\n GC_REFCOUNT(ht)=1;\n GC_TYPE_INFO(ht)=IS_ARRAY;\n ht->u.flags = ...;\n ht->nTableSize = zend_hash_check_size(nSize);\n ht->nTableMask = HT_MIN_MASK;\n HT_SET_DATA_ADDR(ht, &uninitialized_bucket);\n ...\n}\n\nNo obvious vuln. Maybe omission of HT_HASH_SIZE? Normal. Return 0."
+        }
+      }
+    ],
+    "created": 1797676705,
+    "model": "MiniMax-M4",
+    "object": "chat.completion",
+    "usage": {
+      "total_tokens": 596,
+      "total_characters": 0,
+      "prompt_tokens": 415,
+      "completion_tokens": 181,
+      "completion_tokens_details": {
+        "reasoning_tokens": 180
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 412
+      }
+    },
+    "input_sensitive": false,
+    "output_sensitive": false,
+    "input_sensitive_type": 0,
+    "output_sensitive_type": 0,
+    "output_sensitive_int": 0,
+    "base_resp": {
+      "status_code": 0,
+      "status_msg": ""
+    }
+  }
+}

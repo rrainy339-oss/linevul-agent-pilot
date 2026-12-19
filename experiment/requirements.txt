@@ -1,0 +1,14 @@
+torch==2.12.1
+transformers==5.12.1
+tokenizers==0.22.2
+huggingface-hub==1.20.1
+numpy==2.5.0
+Jinja2==3.1.6
+platformdirs==4.10.0
+pydantic==2.10.4
+python-dotenv==1.0.1
+PyYAML==6.0.3
+requests==2.34.2
+rich==15.0.0
+# Official core installed separately with --no-deps into vendor
+# mini-swe-agent==3.1.0

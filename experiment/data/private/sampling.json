@@ -1,0 +1,9 @@
+{
+  "seed": 42,
+  "eligible": [
+    10695,
+    306
+  ],
+  "train_overlap": "unknown: no training split",
+  "source": "assets/test.csv"
+}

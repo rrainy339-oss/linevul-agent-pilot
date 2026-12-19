@@ -1,0 +1,30 @@
+[
+  {
+    "pair": 1,
+    "truth": 1,
+    "correct": 0,
+    "input_id": "ba4491418a7f8621fe7666815c25bb6b2208bdfa688644cbd7dd431ee5649c75",
+    "status": "ok",
+    "prediction": 0,
+    "tokens": 5029,
+    "truncated": true,
+    "omitted_tokens": 4519,
+    "omitted_fraction": 0.8985881885066613,
+    "forward_s": 4.392592499993043,
+    "elapsed_s": 4.421398600010434
+  },
+  {
+    "pair": 1,
+    "truth": 0,
+    "correct": 1,
+    "input_id": "d36c9e1a20d19abd63d5695dac7a6cab590dae539a82efbbe3c6455311a96cb3",
+    "status": "ok",
+    "prediction": 0,
+    "tokens": 5161,
+    "truncated": true,
+    "omitted_tokens": 4651,
+    "omitted_fraction": 0.9011819414842085,
+    "forward_s": 3.8207442999992054,
+    "elapsed_s": 3.8499728000024334
+  }
+]

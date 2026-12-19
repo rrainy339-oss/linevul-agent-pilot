@@ -1,0 +1,202 @@
+{
+  "9d1a3c506e2b2f86": {
+    "index": 6684,
+    "ground_truth": 0
+  },
+  "6a2cc12b90976da2": {
+    "index": 2535,
+    "ground_truth": 0
+  },
+  "eb7548ab5cd9fa6d": {
+    "index": 3249,
+    "ground_truth": 0
+  },
+  "befa462781a16d45": {
+    "index": 2478,
+    "ground_truth": 1
+  },
+  "570252f960782954": {
+    "index": 13670,
+    "ground_truth": 1
+  },
+  "438667e8d14a1424": {
+    "index": 6267,
+    "ground_truth": 0
+  },
+  "dc2ee2180da390da": {
+    "index": 7355,
+    "ground_truth": 1
+  },
+  "9b0380ecd8cc59ec": {
+    "index": 901,
+    "ground_truth": 0
+  },
+  "ef66d23da8f4703b": {
+    "index": 18478,
+    "ground_truth": 0
+  },
+  "5c0ad39e52ac8063": {
+    "index": 14319,
+    "ground_truth": 1
+  },
+  "82f5e906855c620f": {
+    "index": 7953,
+    "ground_truth": 0
+  },
+  "6e25942a04e99835": {
+    "index": 18727,
+    "ground_truth": 1
+  },
+  "a424b2a9629e1811": {
+    "index": 5072,
+    "ground_truth": 1
+  },
+  "8820ec0b38746db8": {
+    "index": 11267,
+    "ground_truth": 1
+  },
+  "9923be17251977e2": {
+    "index": 1542,
+    "ground_truth": 1
+  },
+  "49fdbdc118287805": {
+    "index": 14805,
+    "ground_truth": 1
+  },
+  "72c3d320005a2db6": {
+    "index": 12593,
+    "ground_truth": 1
+  },
+  "cd3f123c507887cc": {
+    "index": 7383,
+    "ground_truth": 1
+  },
+  "a4c8c43577829337": {
+    "index": 2986,
+    "ground_truth": 0
+  },
+  "d2e95b0e0bc37c58": {
+    "index": 11207,
+    "ground_truth": 1
+  },
+  "6461d3792925643f": {
+    "index": 12495,
+    "ground_truth": 1
+  },
+  "b781b90e38cb4894": {
+    "index": 16771,
+    "ground_truth": 1
+  },
+  "6568437f925c70c9": {
+    "index": 803,
+    "ground_truth": 0
+  },
+  "e6cce9c71608081b": {
+    "index": 8475,
+    "ground_truth": 1
+  },
+  "98bced362cbba530": {
+    "index": 16267,
+    "ground_truth": 0
+  },
+  "fda4fcfada4f6ab5": {
+    "index": 9151,
+    "ground_truth": 1
+  },
+  "0e3a47214c28154b": {
+    "index": 18765,
+    "ground_truth": 0
+  },
+  "d8938dc2414f978d": {
+    "index": 15812,
+    "ground_truth": 0
+  },
+  "f7adc3a9c0199249": {
+    "index": 5704,
+    "ground_truth": 0
+  },
+  "a5dff4a5c3cb9cbf": {
+    "index": 2797,
+    "ground_truth": 1
+  },
+  "0807b1385e3dc5c1": {
+    "index": 12228,
+    "ground_truth": 0
+  },
+  "022ab6943b5bc0c8": {
+    "index": 4946,
+    "ground_truth": 1
+  },
+  "27f0b4b798f7642a": {
+    "index": 17061,
+    "ground_truth": 0
+  },
+  "05fbd8fad38b36c1": {
+    "index": 3882,
+    "ground_truth": 1
+  },
+  "20da575b3f386139": {
+    "index": 278,
+    "ground_truth": 1
+  },
+  "5da5fc31a81a3b26": {
+    "index": 14689,
+    "ground_truth": 0
+  },
+  "94db29f8b47c6c1c": {
+    "index": 12157,
+    "ground_truth": 0
+  },
+  "3d1d408d89218571": {
+    "index": 4043,
+    "ground_truth": 0
+  },
+  "195a87df347c0813": {
+    "index": 11428,
+    "ground_truth": 1
+  },
+  "37ef91e6546f270a": {
+    "index": 6397,
+    "ground_truth": 0
+  },
+  "6a87ed87583cefa2": {
+    "index": 17365,
+    "ground_truth": 1
+  },
+  "23928ac31caad790": {
+    "index": 2729,
+    "ground_truth": 0
+  },
+  "5762b9ab81557256": {
+    "index": 752,
+    "ground_truth": 0
+  },
+  "2dd6c7124886b48c": {
+    "index": 7052,
+    "ground_truth": 0
+  },
+  "09df02fba2c4670d": {
+    "index": 963,
+    "ground_truth": 0
+  },
+  "09a2527377a1165d": {
+    "index": 3137,
+    "ground_truth": 1
+  },
+  "be8d2a955d6ef696": {
+    "index": 15804,
+    "ground_truth": 0
+  },
+  "791b01c4b0d534a6": {
+    "index": 2949,
+    "ground_truth": 1
+  },
+  "cb3461c367855c67": {
+    "index": 11912,
+    "ground_truth": 1
+  },
+  "c7d9afe8a31836ab": {
+    "index": 17373,
+    "ground_truth": 0
+  }
+}

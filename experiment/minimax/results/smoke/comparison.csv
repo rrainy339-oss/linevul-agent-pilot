@@ -1,0 +1,13 @@
+﻿model,group,run,n,positive,negative,actual_positive,accuracy,cost_cny
+qwen2.5-coder:0.5b,G2,1,5,5,0,2,0.4,0
+qwen2.5-coder:0.5b,G2,2,5,5,0,2,0.4,0
+qwen2.5-coder:0.5b,G2,all,10,10,0,4,0.4,0
+qwen2.5-coder:0.5b,G3,1,5,5,0,2,0.4,0
+qwen2.5-coder:0.5b,G3,2,5,5,0,2,0.4,0
+qwen2.5-coder:0.5b,G3,all,10,10,0,4,0.4,0
+MiniMax-M4,G2,1,5,1,4,2,0.8,0.06656759999999999
+MiniMax-M4,G2,2,5,2,3,2,1.0,0.0682222
+MiniMax-M4,G2,all,10,3,7,4,0.9,0.1347898
+MiniMax-M4,G3,1,5,2,3,2,1.0,0.0246632
+MiniMax-M4,G3,2,5,2,3,2,1.0,0.0131608
+MiniMax-M4,G3,all,10,4,6,4,1.0,0.037823999999999997
