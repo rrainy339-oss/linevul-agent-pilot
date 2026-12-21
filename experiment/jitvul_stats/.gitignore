@@ -1,0 +1,4 @@
+.deps/
+__pycache__/
+.ruff_cache/
+functions/
