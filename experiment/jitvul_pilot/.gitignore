@@ -1,0 +1,7 @@
+snapshots/
+private/
+traces/
+inputs.jsonl
+*.part
+__pycache__/
+.ruff_cache/

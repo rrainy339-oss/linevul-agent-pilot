@@ -1,0 +1,10 @@
+{
+  "exiv2": {
+    "same_tokens": false,
+    "same_first510": true
+  },
+  "tor": {
+    "same_tokens": true,
+    "same_first510": true
+  }
+}

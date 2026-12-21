@@ -1,0 +1,42 @@
+{
+  "seed": 42,
+  "release": "00e8f9ad6a74cac59a21354da093a6845af7b1af",
+  "cases": [
+    {
+      "row": 262,
+      "project": "exiv2",
+      "repo": "Exiv2/exiv2",
+      "side": "introducing",
+      "commit": "f707cfa0fd59efcfc354b75f9012ce39fc5666d1",
+      "file": "src/image.cpp",
+      "sample_id": "ba4491418a7f8621"
+    },
+    {
+      "row": 262,
+      "project": "exiv2",
+      "repo": "Exiv2/exiv2",
+      "side": "fixing",
+      "commit": "6e3855aed7ba8bb4731fc4087ca7f9078b2f3d97",
+      "file": "src/image.cpp",
+      "sample_id": "d36c9e1a20d19abd"
+    },
+    {
+      "row": 110,
+      "project": "tor",
+      "repo": "torproject/tor",
+      "side": "introducing",
+      "commit": "e4bfa734a60555a1871a008c2a125fe55d564aa1",
+      "file": "src/core/or/connection_edge.c",
+      "sample_id": "7049cb4511d9783e"
+    },
+    {
+      "row": 110,
+      "project": "tor",
+      "repo": "torproject/tor",
+      "side": "fixing",
+      "commit": "80c404c4b79f3bcba3fc4585d4c62a62a04f3ed9",
+      "file": "src/core/or/connection_edge.c",
+      "sample_id": "a708042791dbf085"
+    }
+  ]
+}
