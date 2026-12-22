@@ -32,7 +32,7 @@
 ## 范围与复核
 
 - 只读处理本地压缩包。包含测试、示例、随附第三方代码及头文件。扩展名清单见 [统计脚本](stats.py)。使用 C 解析 .c 和 Tor 的 .h/.inc，其他所选文件按 C++ 解析。语言选择是启发式规则。
-- 计数对象为 Tree-sitter 的 function_definition 节点，包含签名到定义末尾的文本，行数包含空行和内部注释。未运行预处理器，宏生成函数可能漏计，条件分支可能重复计入。不单独计数声明和 lambda 表达式。无解析错误也不保证编译可用。仅输出汇总，未持久化逐函数正文、名称和位置索引。
+- 计数对象为 Tree-sitter 的 function_definition 节点，包含签名到定义末尾的文本，行数包含空行和内部注释。未运行预处理器，宏生成函数可能漏计，条件分支可能重复计入。不单独计数声明和 lambda 表达式。无解析错误也不保证编译可用。统计脚本仅输出汇总，另由 [提取脚本](extract_functions.py) 生成[逐函数数据](functions/)。
 - 复用 assets 中的 RoBERTa 分词器。512 个位置预留两个特殊 Token。按原实验 tokenize 和分词器后端分别统计，两次每版总 Token、超限定义数、窗口外 Token 数一致。分位数采用最近秩法。
 - 本机 Python 3.12.5，tree-sitter 0.25.2，tree-sitter-c 0.24.2，tree-sitter-cpp 0.23.4（安装在本目录 .deps），transformers 5.12.1。项目根目录执行 python -B experiment/jitvul_stats/stats.py 可重新生成三个 CSV，需要已有本地归档及分词器。
 - [汇总及分位数](summary.csv) · [分箱计数](distribution.csv) · [跨版本对比](versions.csv)

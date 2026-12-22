@@ -18,3 +18,5 @@ unsettled.json
 *.pem
 *.key
 experiment/jitvul/benchmark.jsonl
+
+/experiment_data/

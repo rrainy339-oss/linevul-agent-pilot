@@ -1,3 +1,0 @@
-﻿project,functions,scored,coverage_pct,predicted_vulnerable,predicted_benign,predicted_vulnerable_pct,truncated_functions,truncated_pct,prob_mean,prob_median,prob_p90,prob_p95,prob_max,prob_min,unique_bodies
-exiv2,3900,989,25.359,5,984,0.5056,0,0.0,0.005323,6.6e-05,0.000245,0.000618,0.999536,4.6e-05,968
-tor,10299,0,0.0,0,0,0.0,0,0.0,,0,0,0,,,0

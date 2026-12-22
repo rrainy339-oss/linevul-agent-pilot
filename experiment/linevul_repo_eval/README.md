@@ -15,8 +15,6 @@ Tor 尚有 6,643 个函数没有预测，其中包括全部 2,397 个超长函�
 - [数据准备](data/data_prep.csv)和[归档校验](data/input_integrity_archives.csv)记录版本与输入规模。两个引入版的正文哈希不匹配和索引缺失均为 0。
 - [长度分布](data/token_histogram.csv)和[截断统计](data/token_stats.csv)涵盖两个引入版本的全部函数。正文窗口为 510 Token。
 - 批量与逐条推理的 44 个验证样本全部同类，记录的最大概率绝对差为 0。该检查只衡量两种推理方式的一致性。
-- [早期测速](data/inference_timing.csv)只覆盖 Exiv2 的 968 个不同正文，前向计算耗时 167.8 秒，平均每秒处理 5.77 个正文。
 
-## 早期记录
 
-[16:55 的分类汇总](data/classification_summary.csv)只记录了 Exiv2 的前 989 个函数。[运行元数据](data/run_meta.json)中的计数为零，不能代表最终进度。最新覆盖率以 coverage_summary.csv 为准。[批量一致性明细](data/batch_consistency.csv)保留每条验证的概率差和标签一致性。[正文校验记录](data/input_integrity_bodies.csv)中的 index_rows_for_project 与全量索引行数不符，函数总数以 data_prep.csv 和实际索引为准。
+批量验证见[一致性明细](data/batch_consistency.csv)。[正文校验记录](data/input_integrity_bodies.csv)中的 index_rows_for_project 与全量索引行数不符，函数总数以 data_prep.csv 和实际索引为准。
