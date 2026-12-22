@@ -1,0 +1,3 @@
+project,side,total,scored,coverage_pct,unscored,positive,negative,positive_pct_of_scored,distinct_scored_bodies,truncated_scored
+exiv2,introducing,3900,3900,100.0,0,372,3528,9.5385,3870,646
+tor,introducing,10299,3656,35.4986,6643,44,3612,1.2035,3581,0

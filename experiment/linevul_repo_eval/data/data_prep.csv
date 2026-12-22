@@ -1,0 +1,3 @@
+﻿project,side,commit,files,files_with_parse_error,files_parse_error_pct,definitions,definitions_with_parse_error,definitions_parse_error_pct,clean_definitions,clean_definitions_pct,distinct_bodies,duplicate_bodies,duplicate_pct,unnamed_definitions,distinct_names,index_rows,jsonl_rows,index_matches_jsonl,snapshot_sha256,official_target_label
+exiv2,introducing,f707cfa0fd59efcfc354b75f9012ce39fc5666d1,294,166,56.4626,3900,590,15.1282,3310,84.8718,3870,30,0.7692,0,3388,3900,3900,True,1fe6e452f78873fef497d6184641cb1a8577ad4e6e49eda4cfee8d576293248f,1
+tor,introducing,e4bfa734a60555a1871a008c2a125fe55d564aa1,1128,503,44.5922,10299,1486,14.4286,8813,85.5714,10207,92,0.8933,0,9689,10299,10299,True,1ff4ac51ddf5615a6b63fef0f25ea4fc97101b690f6fa16290b97313a4c8f204,1

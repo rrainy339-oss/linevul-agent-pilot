@@ -1,0 +1,7 @@
+{
+  "torch": "2.12.1+cpu",
+  "threads": 4,
+  "batch": 8,
+  "wall_clock_min": 0,
+  "unique_bodies": 0
+}

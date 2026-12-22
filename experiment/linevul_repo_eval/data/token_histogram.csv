@@ -1,0 +1,15 @@
+﻿project,side,low,high,count,pct
+exiv2,introducing,0,128,2011,51.5641
+exiv2,introducing,129,256,654,16.7692
+exiv2,introducing,257,510,589,15.1026
+exiv2,introducing,511,1024,379,9.7179
+exiv2,introducing,1025,2048,171,4.3846
+exiv2,introducing,2049,4096,66,1.6923
+exiv2,introducing,4097,inf,30,0.7692
+tor,introducing,0,128,3989,38.7319
+tor,introducing,129,256,2051,19.9146
+tor,introducing,257,510,1862,18.0794
+tor,introducing,511,1024,1372,13.3217
+tor,introducing,1025,2048,710,6.8939
+tor,introducing,2049,4096,238,2.3109
+tor,introducing,4097,inf,77,0.7476

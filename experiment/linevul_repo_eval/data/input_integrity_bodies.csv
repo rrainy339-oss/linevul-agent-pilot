@@ -1,0 +1,3 @@
+﻿project,side,jsonl_rows,body_sha256_mismatched,bodies_missing_from_index,distinct_files,total_function_lines,index_rows_for_project,all_ok
+exiv2,introducing,3900,0,0,213,81376,12,1
+tor,introducing,10299,0,0,629,306517,733,1
