@@ -1,0 +1,909 @@
+{
+  "rows": [
+    {
+      "run_id": "G2:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 995,
+      "output_tokens": 140,
+      "cached_tokens": 896,
+      "cost": 0.0035638
+    },
+    {
+      "run_id": "G2:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 1085,
+      "output_tokens": 173,
+      "cached_tokens": 1024,
+      "cost": 0.0040722
+    },
+    {
+      "run_id": "G2:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 1463,
+      "output_tokens": 131,
+      "cached_tokens": 1024,
+      "cost": 0.0051222
+    },
+    {
+      "run_id": "G2:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 1644,
+      "output_tokens": 156,
+      "cached_tokens": 1408,
+      "cost": 0.0047224
+    },
+    {
+      "run_id": "G2:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 2895,
+      "output_tokens": 211,
+      "cached_tokens": 1536,
+      "cost": 0.0114758
+    },
+    {
+      "run_id": "G2:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 3111,
+      "output_tokens": 227,
+      "cached_tokens": 2880,
+      "cost": 0.006559
+    },
+    {
+      "run_id": "G2:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 3381,
+      "output_tokens": 300,
+      "cached_tokens": 3072,
+      "cost": 0.0084666
+    },
+    {
+      "run_id": "G2:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 7076,
+      "output_tokens": 534,
+      "cached_tokens": 3328,
+      "cost": 0.0304184
+    },
+    {
+      "run_id": "G2:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 10837,
+      "output_tokens": 376,
+      "cached_tokens": 7040,
+      "cost": 0.028617
+    },
+    {
+      "run_id": "G2:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 14257,
+      "output_tokens": 148,
+      "cached_tokens": 10816,
+      "cost": 0.0234098
+    },
+    {
+      "run_id": "G2:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 17991,
+      "output_tokens": 1126,
+      "cached_tokens": 14208,
+      "cost": 0.0456974
+    },
+    {
+      "run_id": "G2:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 21284,
+      "output_tokens": 1128,
+      "cached_tokens": 17920,
+      "cost": 0.044756
+    },
+    {
+      "run_id": "G2:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 22778,
+      "output_tokens": 878,
+      "cached_tokens": 21248,
+      "cost": 0.0315844
+    },
+    {
+      "run_id": "G2:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 24244,
+      "output_tokens": 1193,
+      "cached_tokens": 22720,
+      "cost": 0.038296
+    },
+    {
+      "run_id": "G2:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 24602,
+      "output_tokens": 909,
+      "cached_tokens": 24192,
+      "cost": 0.0274876
+    },
+    {
+      "run_id": "G2:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 26272,
+      "output_tokens": 2339,
+      "cached_tokens": 24576,
+      "cost": 0.0626328
+    },
+    {
+      "run_id": "G2:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 26431,
+      "output_tokens": 165,
+      "cached_tokens": 26240,
+      "cost": 0.012127
+    },
+    {
+      "run_id": "G2:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 30164,
+      "output_tokens": 2283,
+      "cached_tokens": 26368,
+      "cost": 0.0725504
+    },
+    {
+      "run_id": "G2:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 33451,
+      "output_tokens": 1561,
+      "cached_tokens": 30080,
+      "cost": 0.057099
+    },
+    {
+      "run_id": "G2:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 35330,
+      "output_tokens": 1751,
+      "cached_tokens": 33408,
+      "cost": 0.0546524
+    },
+    {
+      "run_id": "G3:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 1484,
+      "output_tokens": 149,
+      "cached_tokens": 1408,
+      "cost": 0.0037824
+    },
+    {
+      "run_id": "G3:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 1574,
+      "output_tokens": 139,
+      "cached_tokens": 1536,
+      "cost": 0.0034308
+    },
+    {
+      "run_id": "G3:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 2501,
+      "output_tokens": 234,
+      "cached_tokens": 1536,
+      "cost": 0.0099658
+    },
+    {
+      "run_id": "G3:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 2728,
+      "output_tokens": 170,
+      "cached_tokens": 2432,
+      "cost": 0.0056096
+    },
+    {
+      "run_id": "G3:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 3531,
+      "output_tokens": 78,
+      "cached_tokens": 2688,
+      "cost": 0.0065814
+    },
+    {
+      "run_id": "G3:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 6926,
+      "output_tokens": 250,
+      "cached_tokens": 3456,
+      "cost": 0.0233868
+    },
+    {
+      "run_id": "G3:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 11074,
+      "output_tokens": 531,
+      "cached_tokens": 6912,
+      "cost": 0.0335036
+    },
+    {
+      "run_id": "G3:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 11466,
+      "output_tokens": 184,
+      "cached_tokens": 11008,
+      "cost": 0.0092724
+    },
+    {
+      "run_id": "G3:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 11681,
+      "output_tokens": 378,
+      "cached_tokens": 11392,
+      "cost": 0.0124226
+    },
+    {
+      "run_id": "G3:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 11854,
+      "output_tokens": 168,
+      "cached_tokens": 11648,
+      "cost": 0.0078844
+    },
+    {
+      "run_id": "G3:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 12002,
+      "output_tokens": 178,
+      "cached_tokens": 11776,
+      "cost": 0.0082228
+    },
+    {
+      "run_id": "G3:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 13217,
+      "output_tokens": 616,
+      "cached_tokens": 11904,
+      "cost": 0.0224562
+    },
+    {
+      "run_id": "G3:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 14598,
+      "output_tokens": 407,
+      "cached_tokens": 13184,
+      "cost": 0.0191652
+    },
+    {
+      "run_id": "G3:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 14866,
+      "output_tokens": 386,
+      "cached_tokens": 14592,
+      "cost": 0.0134676
+    },
+    {
+      "run_id": "G3:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 18973,
+      "output_tokens": 647,
+      "cached_tokens": 14848,
+      "cost": 0.0380194
+    },
+    {
+      "run_id": "G3:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 21641,
+      "output_tokens": 595,
+      "cached_tokens": 18944,
+      "cost": 0.0310682
+    },
+    {
+      "run_id": "G3:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 24619,
+      "output_tokens": 547,
+      "cached_tokens": 21632,
+      "cost": 0.0323646
+    },
+    {
+      "run_id": "G3:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 24796,
+      "output_tokens": 126,
+      "cached_tokens": 24576,
+      "cost": 0.0109928
+    },
+    {
+      "run_id": "G3:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 27174,
+      "output_tokens": 152,
+      "cached_tokens": 24704,
+      "cost": 0.0228012
+    },
+    {
+      "run_id": "G3:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 29229,
+      "output_tokens": 270,
+      "cached_tokens": 27136,
+      "cost": 0.0240058
+    },
+    {
+      "run_id": "G3:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 32367,
+      "output_tokens": 720,
+      "cached_tokens": 29184,
+      "cost": 0.0390702
+    },
+    {
+      "run_id": "G3:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 34690,
+      "output_tokens": 1537,
+      "cached_tokens": 32256,
+      "cost": 0.0525868
+    },
+    {
+      "run_id": "G3:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 34881,
+      "output_tokens": 164,
+      "cached_tokens": 34688,
+      "cost": 0.0146514
+    },
+    {
+      "run_id": "G3:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 35101,
+      "output_tokens": 89,
+      "cached_tokens": 34816,
+      "cost": 0.0136498
+    },
+    {
+      "run_id": "G3:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 35191,
+      "output_tokens": 463,
+      "cached_tokens": 35072,
+      "cost": 0.0203766
+    },
+    {
+      "run_id": "G3:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 37185,
+      "output_tokens": 1259,
+      "cached_tokens": 35072,
+      "cost": 0.0462666
+    },
+    {
+      "run_id": "G3:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 42492,
+      "output_tokens": 3191,
+      "cached_tokens": 37120,
+      "cost": 0.101816
+    },
+    {
+      "run_id": "G3:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 43009,
+      "output_tokens": 1480,
+      "cached_tokens": 42368,
+      "cost": 0.0455154
+    },
+    {
+      "run_id": "G3:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 44596,
+      "output_tokens": 832,
+      "cached_tokens": 43008,
+      "cost": 0.0374824
+    },
+    {
+      "run_id": "G3:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 46765,
+      "output_tokens": 1355,
+      "cached_tokens": 44544,
+      "cost": 0.0515682
+    },
+    {
+      "run_id": "G3:exiv2_vuln:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 46855,
+      "output_tokens": 1345,
+      "cached_tokens": 46720,
+      "cost": 0.041591
+    },
+    {
+      "run_id": "G2:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 993,
+      "output_tokens": 93,
+      "cached_tokens": 896,
+      "cost": 0.0026138
+    },
+    {
+      "run_id": "G2:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 1364,
+      "output_tokens": 181,
+      "cached_tokens": 896,
+      "cost": 0.0062288
+    },
+    {
+      "run_id": "G2:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 1555,
+      "output_tokens": 181,
+      "cached_tokens": 1280,
+      "cost": 0.005379
+    },
+    {
+      "run_id": "G2:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 3126,
+      "output_tokens": 174,
+      "cached_tokens": 1536,
+      "cost": 0.0118908
+    },
+    {
+      "run_id": "G2:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 5810,
+      "output_tokens": 343,
+      "cached_tokens": 3072,
+      "cost": 0.0214716
+    },
+    {
+      "run_id": "G2:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 8958,
+      "output_tokens": 389,
+      "cached_tokens": 5760,
+      "cost": 0.025498
+    },
+    {
+      "run_id": "G2:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 9359,
+      "output_tokens": 272,
+      "cached_tokens": 8832,
+      "cost": 0.0107246
+    },
+    {
+      "run_id": "G2:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 10905,
+      "output_tokens": 419,
+      "cached_tokens": 9344,
+      "cost": 0.0189882
+    },
+    {
+      "run_id": "G2:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 14468,
+      "output_tokens": 203,
+      "cached_tokens": 10880,
+      "cost": 0.025264
+    },
+    {
+      "run_id": "G2:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 16967,
+      "output_tokens": 361,
+      "cached_tokens": 14464,
+      "cost": 0.0240742
+    },
+    {
+      "run_id": "G2:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 20513,
+      "output_tokens": 640,
+      "cached_tokens": 16896,
+      "cost": 0.0359538
+    },
+    {
+      "run_id": "G2:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 20723,
+      "output_tokens": 150,
+      "cached_tokens": 20480,
+      "cost": 0.010359
+    },
+    {
+      "run_id": "G2:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 21342,
+      "output_tokens": 384,
+      "cached_tokens": 20608,
+      "cost": 0.0175324
+    },
+    {
+      "run_id": "G2:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 21603,
+      "output_tokens": 27,
+      "cached_tokens": 21248,
+      "cost": 0.0086894
+    },
+    {
+      "run_id": "G2:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 21693,
+      "output_tokens": 135,
+      "cached_tokens": 21504,
+      "cost": 0.0100962
+    },
+    {
+      "run_id": "G2:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 22880,
+      "output_tokens": 991,
+      "cached_tokens": 21632,
+      "cost": 0.0325496
+    },
+    {
+      "run_id": "G2:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 23110,
+      "output_tokens": 1047,
+      "cached_tokens": 22784,
+      "cost": 0.0294052
+    },
+    {
+      "run_id": "G2:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 26794,
+      "output_tokens": 909,
+      "cached_tokens": 23040,
+      "cost": 0.043862
+    },
+    {
+      "run_id": "G2:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 27290,
+      "output_tokens": 705,
+      "cached_tokens": 26752,
+      "cost": 0.0248156
+    },
+    {
+      "run_id": "G2:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 29463,
+      "output_tokens": 1043,
+      "cached_tokens": 27264,
+      "cost": 0.0400342
+    },
+    {
+      "run_id": "G2:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 32557,
+      "output_tokens": 1467,
+      "cached_tokens": 29440,
+      "cost": 0.053757
+    },
+    {
+      "run_id": "G2:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 35588,
+      "output_tokens": 1191,
+      "cached_tokens": 32512,
+      "cost": 0.0489536
+    },
+    {
+      "run_id": "G2:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 39390,
+      "output_tokens": 1245,
+      "cached_tokens": 35584,
+      "cost": 0.0546052
+    },
+    {
+      "run_id": "G2:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 42372,
+      "output_tokens": 918,
+      "cached_tokens": 39296,
+      "cost": 0.0455288
+    },
+    {
+      "run_id": "G2:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 45339,
+      "output_tokens": 1187,
+      "cached_tokens": 42368,
+      "cost": 0.0513054
+    },
+    {
+      "run_id": "G2:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 45819,
+      "output_tokens": 491,
+      "cached_tokens": 45312,
+      "cost": 0.0259486
+    },
+    {
+      "run_id": "G2:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 49724,
+      "output_tokens": 2619,
+      "cached_tokens": 45696,
+      "cost": 0.0862288
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 1483,
+      "output_tokens": 104,
+      "cached_tokens": 1280,
+      "cost": 0.003479
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 1572,
+      "output_tokens": 205,
+      "cached_tokens": 1536,
+      "cost": 0.0047408
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 1922,
+      "output_tokens": 138,
+      "cached_tokens": 1536,
+      "cost": 0.0051508
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 2349,
+      "output_tokens": 71,
+      "cached_tokens": 1920,
+      "cost": 0.004141
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 3158,
+      "output_tokens": 172,
+      "cached_tokens": 2304,
+      "cost": 0.0084012
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 3359,
+      "output_tokens": 143,
+      "cached_tokens": 3072,
+      "cost": 0.0052166
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 3451,
+      "output_tokens": 43,
+      "cached_tokens": 3328,
+      "cost": 0.0024734
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 6088,
+      "output_tokens": 380,
+      "cached_tokens": 3328,
+      "cost": 0.0223984
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 9229,
+      "output_tokens": 517,
+      "cached_tokens": 6016,
+      "cost": 0.0282098
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 12092,
+      "output_tokens": 365,
+      "cached_tokens": 9216,
+      "cost": 0.0244448
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 13377,
+      "output_tokens": 453,
+      "cached_tokens": 12032,
+      "cost": 0.0193946
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 13585,
+      "output_tokens": 105,
+      "cached_tokens": 13312,
+      "cost": 0.0074586
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 13703,
+      "output_tokens": 56,
+      "cached_tokens": 13568,
+      "cost": 0.0058654
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 15132,
+      "output_tokens": 153,
+      "cached_tokens": 13696,
+      "cost": 0.0143488
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 15275,
+      "output_tokens": 44,
+      "cached_tokens": 15104,
+      "cost": 0.0062662
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 15352,
+      "output_tokens": 64,
+      "cached_tokens": 15232,
+      "cost": 0.0064496
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 15433,
+      "output_tokens": 43,
+      "cached_tokens": 15232,
+      "cost": 0.0064346
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 15855,
+      "output_tokens": 388,
+      "cached_tokens": 15360,
+      "cost": 0.014843
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 15945,
+      "output_tokens": 373,
+      "cached_tokens": 15744,
+      "cost": 0.0131882
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 16979,
+      "output_tokens": 989,
+      "cached_tokens": 15872,
+      "cost": 0.0300766
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 19274,
+      "output_tokens": 254,
+      "cached_tokens": 16896,
+      "cost": 0.0220388
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 20267,
+      "output_tokens": 62,
+      "cached_tokens": 19200,
+      "cost": 0.012335
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 23900,
+      "output_tokens": 1215,
+      "cached_tokens": 20224,
+      "cost": 0.0487472
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 26076,
+      "output_tokens": 729,
+      "cached_tokens": 23808,
+      "cost": 0.0330624
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 27278,
+      "output_tokens": 860,
+      "cached_tokens": 25984,
+      "cost": 0.0314652
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 27410,
+      "output_tokens": 54,
+      "cached_tokens": 27264,
+      "cost": 0.0099892
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 27505,
+      "output_tokens": 55,
+      "cached_tokens": 27392,
+      "cost": 0.0098826
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 27601,
+      "output_tokens": 85,
+      "cached_tokens": 27392,
+      "cost": 0.0109626
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 29689,
+      "output_tokens": 824,
+      "cached_tokens": 27520,
+      "cost": 0.035581
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 29966,
+      "output_tokens": 46,
+      "cached_tokens": 29568,
+      "cost": 0.0117804
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 30698,
+      "output_tokens": 962,
+      "cached_tokens": 29952,
+      "cost": 0.0319556
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 32062,
+      "output_tokens": 1295,
+      "cached_tokens": 30592,
+      "cost": 0.0424276
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 32705,
+      "output_tokens": 811,
+      "cached_tokens": 32000,
+      "cost": 0.029345
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 34041,
+      "output_tokens": 1773,
+      "cached_tokens": 32640,
+      "cost": 0.052257
+    },
+    {
+      "run_id": "G3:exiv2_fixed:r2",
+      "model": "MiniMax-M3",
+      "input_tokens": 37496,
+      "output_tokens": 2083,
+      "cached_tokens": 33984,
+      "cost": 0.0694152
+    }
+  ],
+  "spent_cny": 2.8322722
+}

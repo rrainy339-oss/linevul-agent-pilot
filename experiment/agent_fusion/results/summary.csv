@@ -1,0 +1,6 @@
+﻿round,group,runs,completed,no_report,api_errors,accuracy,detection_rate,location_hit_rate,file_hit_rate,llm_calls_total,llm_calls_mean,tool_calls_total,tool_calls_mean,input_tokens_total,output_tokens_total,total_tokens_mean,context_items_mean,context_bytes_mean,seconds_total,seconds_mean,api_cost_cny,dl_model_seconds,changed_linevul_verdicts,followed_linevul_locations,statuses
+1,G1,2,2,0,0,0.5,1.0,0.0,0.0,0,0.0,0,0.0,0,0,0.0,3881.5,0.0,7029.2,3514.6,0.0,7029.2,0,0,ok
+1,G2,2,1,1,0,1.0,1.0,0.0,0.0,42,21.0,40,20.0,855283,25803,440543.0,20.0,152456.0,379.8,189.9,1.171445,0.0,0,0,budget_exhausted;ok
+1,G3,3,1,1,1,1.0,1.0,0.0,0.0,44,14.67,38,12.67,600243,19807,206683.3,12.67,63926.3,330.3,110.1,0.889285,10535.2,0,0,api_error;budget_exhausted;ok
+2,G2,2,2,0,0,0.5,1.0,0.0,0.0,47,23.5,45,22.5,908996,33494,471245.0,22.5,144784.5,520.1,260.0,1.345068,0.0,0,0,ok
+2,G3,2,2,0,0,0.5,1.0,0.0,0.0,66,33.0,61,30.5,1320373,34554,677463.5,30.5,118044.0,576.6,288.3,1.487204,7029.2,0,0,ok

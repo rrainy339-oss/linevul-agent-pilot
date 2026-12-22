@@ -1,0 +1,12 @@
+round,group,sample_id,commit,status,exit_status,truth,prediction,correct,file_hit,function_hit,location_hit,llm_calls,tool_calls,input_tokens,output_tokens,cached_tokens,total_tokens,seconds,api_cost_cny,dl_model_seconds,context_items,context_bytes
+1,G1,exiv2_fixed,6e3855aed7ba8bb4731fc4087ca7f9078b2f3d97,ok,LineVul,0,1,0,0,0,0,0,0,0,0,0,0,3523.2,0.0,3523.2,3893,0
+1,G1,exiv2_vuln,f707cfa0fd59efcfc354b75f9012ce39fc5666d1,ok,LineVul,1,1,1,0,0,0,0,0,0,0,0,0,3506.0,0.0,3506.0,3870,0
+1,G2,exiv2_fixed,6e3855aed7ba8bb4731fc4087ca7f9078b2f3d97,budget_exhausted,LimitsExceeded,0,,0,0,0,0,25,25,658530,19538,602176,678068,266.12,0.8531828,0.0,25,232220
+1,G2,exiv2_vuln,f707cfa0fd59efcfc354b75f9012ce39fc5666d1,ok,Submitted,1,1,1,0,0,0,17,15,196753,6265,168256,203018,113.7,0.3182618,0.0,15,72692
+1,G3,exiv2_fixed,6e3855aed7ba8bb4731fc4087ca7f9078b2f3d97,budget_exhausted,LimitsExceeded,0,,0,0,0,0,25,22,358888,13458,323520,372346,219.45,0.543056,3523.2,22,99109
+1,G3,exiv2_vuln,f707cfa0fd59efcfc354b75f9012ce39fc5666d1,api_error,,1,,0,0,0,0,1,0,0,0,0,0,5.21,0,3506.0,0,0
+1,G3,exiv2_vuln,f707cfa0fd59efcfc354b75f9012ce39fc5666d1,ok,Submitted,1,1,1,0,0,0,18,16,241355,6349,210112,247704,105.66,0.3462286,3506.0,16,92670
+2,G2,exiv2_fixed,6e3855aed7ba8bb4731fc4087ca7f9078b2f3d97,ok,Submitted,0,1,0,0,0,0,27,26,599705,17765,549376,617470,305.07,0.7717578,0.0,26,151402
+2,G2,exiv2_vuln,f707cfa0fd59efcfc354b75f9012ce39fc5666d1,ok,Submitted,1,1,1,0,0,0,20,19,309291,15729,273984,325020,215.0,0.5733102,0.0,19,138167
+2,G3,exiv2_fixed,6e3855aed7ba8bb4731fc4087ca7f9078b2f3d97,ok,Submitted,0,1,0,0,0,0,35,33,621307,15914,583104,637221,246.01,0.6842262,3523.2,33,105440
+2,G3,exiv2_vuln,f707cfa0fd59efcfc354b75f9012ce39fc5666d1,ok,Submitted,1,1,1,0,0,0,31,28,699066,18640,652160,717706,330.56,0.802978,3506.0,28,130648

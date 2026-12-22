@@ -2,10 +2,11 @@
 
 | 实验 | 结果 | 范围 |
 |---|---|---|
+| Exiv2 融合预实验（12 月 22 日） | [两轮对照与费用](experiment/agent_fusion/results/README.md) · [逐次指标](experiment/agent_fusion/results/run_metrics.csv) | 2 个版本，11 次运行记录 |
 | Tree-sitter 函数提取 | [统计报告](experiment/jitvul_stats/REPORT.md) · [函数索引](experiment/jitvul_stats/functions/index.csv) | 4 个版本，28,580 个函数定义 |
 | LineVul 评估 | [实验报告](experiment/linevul_repo_eval/README.md) · [分类汇总](experiment/linevul_repo_eval/data/coverage_summary.csv) | 两个引入版本，已覆盖 7,556 / 14,199 个函数 |
 | 输入长度 | [Token 分布](experiment/linevul_repo_eval/data/token_histogram.csv) · [截断统计](experiment/linevul_repo_eval/data/token_stats.csv) | 两个引入版本的全部函数 |
 
-截至 2026-12-21 18:58（北京时间），Exiv2 引入版已全部覆盖，Tor 引入版仍有 6,643 个函数未预测。两个修复版本仅完成函数提取和统计。
+截至 2026-12-21 18:58（北京时间），Exiv2 引入版已全部覆盖，Tor 引入版仍有 6,643 个函数未预测。12 月 22 日的融合预实验另行评估了 Exiv2 修复版。
 
 当前分支保留本轮结果、共用输入和实验代码。早期实验结果可在提交 c9bff78 中查阅。
