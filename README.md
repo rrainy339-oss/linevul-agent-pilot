@@ -1,7 +1,8 @@
-# Exiv2 和 Tor 实验数据
+# LineVul 与 Agent 实验数据
 
 | 实验 | 结果 | 范围 |
 |---|---|---|
+| JITVul 受控上下文融合 | [实验报告](experiment/controlled_fusion/REPORT.md) · [分类指标](experiment/controlled_fusion/metrics.csv) · [效率汇总](experiment/controlled_fusion/summary.csv) | 10 个项目，10 对样本，60 条预测 |
 | Exiv2 融合预实验（12 月 22 日） | [两轮对照与费用](experiment/agent_fusion/results/README.md) · [逐次指标](experiment/agent_fusion/results/run_metrics.csv) | 2 个版本，11 次运行记录 |
 | Tree-sitter 函数提取 | [统计报告](experiment/jitvul_stats/REPORT.md) · [函数索引](experiment/jitvul_stats/functions/index.csv) | 4 个版本，28,580 个函数定义 |
 | LineVul 评估 | [实验报告](experiment/linevul_repo_eval/README.md) · [分类汇总](experiment/linevul_repo_eval/data/coverage_summary.csv) | 两个引入版本，已覆盖 7,556 / 14,199 个函数 |

@@ -1,0 +1,4 @@
+﻿group,n,sessions_with_reads,llm_calls_total,llm_calls_mean,tool_calls_total,tool_calls_mean,contexts_total,contexts_mean,input_tokens_total,input_tokens_mean,output_tokens_total,output_tokens_mean,cached_tokens_total,cached_tokens_mean,cost_cny_total,cost_cny_mean,seconds_total,seconds_mean
+G1,20,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50.3257627,2.51628813
+G2,20,12,33,1.65,13,0.65,31,1.55,90253,4512.65,159,7.95,40960,2048,0.1014964,0.00507482,66.9543119,3.34771559
+G3,20,8,29,1.45,9,0.45,19,0.95,75268,3763.4,136,6.8,30976,1548.8,0.09091104,0.00454555,56.989059,2.84945295
