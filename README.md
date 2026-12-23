@@ -2,6 +2,7 @@
 
 | 实验 | 结果 | 范围 |
 |---|---|---|
+| JITVul 受控上下文融合 · 全量 | [报告与格式泄漏说明](experiment/controlled_fusion_90/publication/REPORT.md) · [分类指标](experiment/controlled_fusion_90/metrics.csv) · [效率汇总](experiment/controlled_fusion_90/summary.csv) | 39 个项目，90 对样本，540 条预测，含首批 10 对 |
 | JITVul 受控上下文融合 | [实验报告](experiment/controlled_fusion/REPORT.md) · [分类指标](experiment/controlled_fusion/metrics.csv) · [效率汇总](experiment/controlled_fusion/summary.csv) | 10 个项目，10 对样本，60 条预测 |
 | Exiv2 融合预实验（12 月 22 日） | [两轮对照与费用](experiment/agent_fusion/results/README.md) · [逐次指标](experiment/agent_fusion/results/run_metrics.csv) | 2 个版本，11 次运行记录 |
 | Tree-sitter 函数提取 | [统计报告](experiment/jitvul_stats/REPORT.md) · [函数索引](experiment/jitvul_stats/functions/index.csv) | 4 个版本，28,580 个函数定义 |

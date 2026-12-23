@@ -1,0 +1,7 @@
+﻿cohort,hint_correct,n,G2_correct,G3_correct,improved,regressed,agreed_with_G1
+all90,True,137,78,126,48,0,126
+all90,False,43,26,12,0,14,31
+new80,True,122,69,114,45,0,114
+new80,False,38,22,8,0,14,30
+pilot10,True,15,9,12,3,0,12
+pilot10,False,5,4,4,0,0,1
