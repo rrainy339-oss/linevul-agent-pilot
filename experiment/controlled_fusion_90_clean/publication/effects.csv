@@ -1,0 +1,4 @@
+﻿group,n,increased,decreased,equal,mean_delta,median_delta,mean_abs_delta,max_abs_delta,flipped,correct_to_wrong,wrong_to_correct,exact_p
+all,180,33,57,90,0.002260875709928061,0.0,0.006661981943337499,0.23552847653627396,2,0,2,0.5
+vulnerable,90,0,0,90,0.0,0.0,0.0,0.0,0,0,0,1.0
+fixed,90,33,57,0,0.004521751419856122,-6.268801371334121e-06,0.013323963886674998,0.23552847653627396,2,0,2,0.5

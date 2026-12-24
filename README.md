@@ -2,6 +2,8 @@
 
 | 实验 | 结果 | 范围 |
 |---|---|---|
+| 函数定位预实验 | [结果与复核说明](experiment/locate_fusion_90/publication/REPORT.md) · [分批汇总](experiment/locate_fusion_90/publication/summary.csv) | 20 个项目，60 次 Agent 尝试 |
+| LineVul 输入清洗复测 | [清洗报告](experiment/controlled_fusion_90_clean/publication/REPORT.md) · [清洗前后指标](experiment/controlled_fusion_90_clean/publication/metrics.csv) | 90 对样本，180 次本地推理 |
 | JITVul 受控上下文融合 · 全量 | [报告与格式泄漏说明](experiment/controlled_fusion_90/publication/REPORT.md) · [分类指标](experiment/controlled_fusion_90/metrics.csv) · [效率汇总](experiment/controlled_fusion_90/summary.csv) | 39 个项目，90 对样本，540 条预测，含首批 10 对 |
 | JITVul 受控上下文融合 | [实验报告](experiment/controlled_fusion/REPORT.md) · [分类指标](experiment/controlled_fusion/metrics.csv) · [效率汇总](experiment/controlled_fusion/summary.csv) | 10 个项目，10 对样本，60 条预测 |
 | Exiv2 融合预实验（12 月 22 日） | [两轮对照与费用](experiment/agent_fusion/results/README.md) · [逐次指标](experiment/agent_fusion/results/run_metrics.csv) | 2 个版本，11 次运行记录 |
